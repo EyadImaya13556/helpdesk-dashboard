@@ -1,0 +1,7 @@
+category_id,name,sla_hours
+1,Password and Account,4
+2,Hardware,24
+3,Software,16
+4,Network and Wi-Fi,8
+5,Printing,12
+6,Email and Microsoft 365,8

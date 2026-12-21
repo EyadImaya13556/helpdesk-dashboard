@@ -1,0 +1,61 @@
+ticket_id,user_id,technician_id,category_id,priority,status,summary,opened_at,resolved_at
+1,1,3,4,Medium,Resolved,Wi-Fi drops in meeting room,2026-10-18 12:15,2026-10-18 22:39
+2,1,3,4,Medium,Closed,Cannot connect to VPN from home,2026-09-02 09:15,2026-09-02 16:27
+3,12,1,5,Medium,Closed,Label printer jamming in warehouse,2026-10-05 14:15,2026-10-05 21:27
+4,6,2,5,Medium,Resolved,Printer showing offline,2026-09-18 10:15,2026-09-18 12:39
+5,6,1,2,Critical,Closed,Keyboard keys not working,2026-10-09 12:00,2026-10-10 09:36
+6,5,1,1,Critical,Resolved,MFA prompt not received,2026-10-24 13:15,2026-10-24 14:03
+7,4,2,6,Medium,Closed,Emails stuck in outbox,2026-10-26 09:45,2026-10-26 20:09
+8,4,3,2,High,Closed,Monitor flickering,2026-10-13 12:00,2026-10-13 21:36
+9,5,1,1,High,Closed,Cannot sign in to Microsoft 365,2026-09-25 12:15,2026-09-25 19:27
+10,6,2,5,Medium,Closed,Label printer jamming in warehouse,2026-09-26 12:00,2026-09-27 03:36
+11,7,4,4,Medium,Resolved,No internet on desk PC,2026-10-27 15:15,2026-10-27 18:27
+12,7,1,6,High,Closed,Shared mailbox missing in Outlook,2026-09-24 11:15,2026-09-24 12:51
+13,3,2,1,Medium,Closed,MFA prompt not received,2026-10-21 14:00,2026-10-21 17:36
+14,1,2,6,High,Closed,Need distribution list created,2026-10-14 09:30,2026-10-14 11:06
+15,1,2,1,High,Resolved,Cannot sign in to Microsoft 365,2026-10-17 12:15,2026-10-17 19:27
+16,3,1,1,High,Closed,Locked out after password expiry,2026-10-05 16:00,2026-10-05 19:12
+17,5,2,6,High,Resolved,Shared mailbox missing in Outlook,2026-09-16 08:15,2026-09-16 09:51
+18,5,1,6,High,Closed,Calendar not syncing on phone,2026-10-05 10:15,2026-10-05 17:27
+19,10,4,4,Critical,Closed,No internet on desk PC,2026-09-28 11:15,2026-09-28 17:39
+20,8,3,6,Low,Closed,Emails stuck in outbox,2026-09-08 11:15,2026-09-08 12:51
+21,1,4,4,Low,Resolved,Wi-Fi drops in meeting room,2026-09-05 08:15,2026-09-05 22:39
+22,5,3,3,High,Resolved,Accounting software error on launch,2026-10-13 15:15,2026-10-14 12:03
+23,8,2,2,Low,Resolved,Docking station not detecting screens,2026-10-22 14:15,2026-10-23 21:27
+24,8,2,3,Low,Closed,Excel crashes when opening large file,2026-10-26 08:00,2026-10-27 04:48
+25,4,2,2,Medium,Resolved,Monitor flickering,2026-10-05 15:15,2026-10-06 05:39
+26,2,1,6,Low,Closed,Shared mailbox missing in Outlook,2026-09-29 16:00,2026-09-29 23:12
+27,5,1,6,Medium,Closed,Need distribution list created,2026-10-25 11:15,2026-10-25 17:39
+28,3,2,6,Medium,Closed,Need distribution list created,2026-09-25 08:45,2026-09-25 13:33
+29,5,1,1,Critical,Closed,New starter needs access to shared drive,2026-09-14 08:00,2026-09-14 08:48
+30,9,1,3,Low,Resolved,Need Adobe Reader installed,2026-09-11 08:00,2026-09-11 22:24
+31,10,3,3,Medium,Closed,Teams not updating,2026-09-16 08:00,2026-09-16 22:24
+32,4,2,6,Medium,Closed,Need distribution list created,2026-10-13 13:15,2026-10-13 16:27
+33,2,3,2,Low,Closed,Docking station not detecting screens,2026-09-01 15:00,2026-09-02 00:36
+34,6,2,1,Medium,Closed,MFA prompt not received,2026-10-27 09:15,2026-10-27 10:51
+35,11,4,4,High,Resolved,Wi-Fi drops in meeting room,2026-10-04 08:30,2026-10-04 11:42
+36,5,1,6,Medium,Closed,Calendar not syncing on phone,2026-10-18 16:15,2026-10-18 23:27
+37,11,2,1,Medium,Resolved,MFA prompt not received,2026-10-25 12:45,2026-10-25 13:33
+38,6,3,1,Low,Closed,New starter needs access to shared drive,2026-10-20 10:30,2026-10-20 13:42
+39,2,3,4,Medium,Closed,No internet on desk PC,2026-09-05 10:00,2026-09-05 17:12
+40,5,1,1,Medium,Closed,MFA prompt not received,2026-09-24 08:30,2026-09-24 10:06
+41,7,1,5,Low,Resolved,Label printer jamming in warehouse,2026-10-10 10:15,2026-10-10 19:51
+42,6,1,5,Medium,Resolved,Printer printing blank pages,2026-10-21 14:15,2026-10-22 11:51
+43,8,1,6,Medium,Closed,Emails stuck in outbox,2026-09-15 11:45,2026-09-16 02:09
+44,4,3,1,Low,Closed,New starter needs access to shared drive,2026-09-26 13:30,2026-09-26 15:54
+45,5,1,5,Low,Resolved,Scan to email not working,2026-10-24 16:30,2026-10-24 23:42
+46,10,1,1,Medium,Closed,New starter needs access to shared drive,2026-09-28 13:30,2026-09-28 17:06
+47,4,3,6,Low,Closed,Emails stuck in outbox,2026-09-17 08:45,2026-09-17 23:09
+48,2,2,2,High,Resolved,Docking station not detecting screens,2026-10-31 13:30,2026-11-01 20:42
+49,6,2,5,Medium,Closed,Label printer jamming in warehouse,2026-09-26 12:15,2026-09-27 03:51
+50,5,4,4,Medium,Closed,Slow network in warehouse,2026-09-26 16:00,2026-09-26 19:12
+51,8,1,3,Critical,Resolved,Teams not updating,2026-10-14 11:45,2026-10-15 08:33
+52,11,1,3,Medium,Closed,Need Adobe Reader installed,2026-10-10 13:00,2026-10-10 22:36
+53,1,2,1,Medium,Open,New starter needs access to shared drive,2026-10-29 09:00,
+54,5,3,3,Medium,Open,Accounting software error on launch,2026-10-30 10:00,
+55,4,2,1,Low,In Progress,New starter needs access to shared drive,2026-10-29 03:00,
+56,9,2,5,Medium,Open,Printer printing blank pages,2026-10-30 05:00,
+57,5,,4,Medium,Open,Wi-Fi drops in meeting room,2026-10-30 04:00,
+58,4,,1,Low,Open,New starter needs access to shared drive,2026-10-29 09:00,
+59,4,,3,High,Open,Excel crashes when opening large file,2026-10-31 12:00,
+60,5,,6,High,Open,Calendar not syncing on phone,2026-10-30 10:00,
